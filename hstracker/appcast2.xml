@@ -1,5 +1,28 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><item>
+            <title>3.7.6</title>
+            <pubDate>Mon, 30 Nov 2026 22:08:17 -0500</pubDate><description>&lt;h2&gt;Battlegrounds&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Added an Actions per Minute counter under the turn counter. Turn it on with &amp;quot;Show Actions per Minute&amp;quot; in the Battlegrounds preferences.&lt;/li&gt;
+&lt;li&gt;The session recap can now show your opponents' leaderboard ranks and ratings. Turn it on with &amp;quot;Show Leaderboard Ratings&amp;quot; in the Battlegrounds preferences.&lt;/li&gt;
+&lt;li&gt;Bob's Buddy now attaches the minion fired by Lock and Load to the right hero power.&lt;/li&gt;
+&lt;li&gt;Fixed the Battlegrounds guides' text running far past the side of the panel in Chinese, Japanese and Korean.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hearthstone&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Added Pack Tracking! Open it from &amp;quot;Pack Tracker&amp;quot; in the Decks menu. It records the packs you open, shows your pity timers on the Open Packs screen, and keeps your pack history, statistics and set completion. Packs can also be added by hand or imported from the PackTracker plugin's history file.&lt;/li&gt;
+&lt;li&gt;Added an option to automatically squelch your opponent at the start of matches. Turn it on in the Trackers preferences. HSTracker asks for Screen Recording access so it can see the squelch option before clicking it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;General&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed a crash that could happen while reading the collection after Hearthstone changed screens.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <sparkle:version>4055</sparkle:version>
+            <sparkle:shortVersionString>3.7.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/HearthSim/HSTracker-Releases/releases/download/3.7.6/HSTracker.app.zip" length="71587549" type="application/octet-stream" sparkle:edSignature="hxyZuBXUUe1DXUsFTvFcJLuKLYQXuiIEhq7RPiR1hkLpMj5wtxxB9Y0M4q5ncVFuZglMtgqh6vSNZM2BB3D3DQ==" sparkle:dsaSignature="MC0CFQCLEg8Q4AtxW4xuSXKXFJwtfmvuzwIUe98Mx/T78dqzjgbfpmf0U5S97eI="/>
+        </item><item>
             <title>3.7.5</title>
             <pubDate>Fri, 27 Nov 2026 15:36:10 -0500</pubDate><description>&lt;h2&gt;Battlegrounds&lt;/h2&gt;
 &lt;ul&gt;
