@@ -10,7 +10,7 @@
 		"removal_id": 1
 	},
 	"bobs_buddy": {
-		"disabled": false,
+		"disabled": true,
 		"min_required_version": "1.59.9",
 		"min_recommended_version": "1.59.9",
 		"sentry_min_required_version": "1.59.11",
