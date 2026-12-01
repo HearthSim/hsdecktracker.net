@@ -10,13 +10,13 @@
 		"removal_id": 1
 	},
 	"bobs_buddy": {
-		"disabled": true,
-		"min_required_version": "1.59.9",
-		"min_recommended_version": "1.59.9",
-		"sentry_min_required_version": "1.59.11",
+		"disabled": false,
+		"min_required_version": "1.61.1",
+		"min_recommended_version": "1.61.1",
+		"sentry_min_required_version": "1.61.1",
 		"metric_sampling": 1.0,
 		"log_lines_kept": 150,
-		"data_quality_warning": false
+		"data_quality_warning": true
 	},
 	"tier7": {
 		"disabled": false
