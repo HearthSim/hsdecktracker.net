@@ -16,7 +16,7 @@
 		"sentry_min_required_version": "1.61.4",
 		"metric_sampling": 1.0,
 		"log_lines_kept": 150,
-		"data_quality_warning": true
+		"data_quality_warning": false
 	},
 	"tier7": {
 		"disabled": false
