@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><item>
+            <title>3.7.7</title>
+            <pubDate>Tue, 01 Dec 2026 20:47:53 -0500</pubDate><description>&lt;p&gt;&lt;strong&gt;Updated for Hearthstone 37.2.0&lt;/strong&gt;&lt;/p&gt;
+&lt;h2&gt;Battlegrounds&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Added a Goldrinn's Blessing counter showing the bonus stats your Beasts get.&lt;/li&gt;
+&lt;li&gt;Added the new cards to the Ancestral Automaton, Blood Gem, Deity, tavern spell and Undead counters.&lt;/li&gt;
+&lt;li&gt;Bob's Buddy now includes Resilient, discarded Growing Oozes, and the minions copied by Cunning Chameleon and Timewarped Graverobber.&lt;/li&gt;
+&lt;li&gt;Redesigned the Tier7 pre-lobby panel. It now shows how many free matches you have left out of your weekly total and when they reset.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <sparkle:version>4058</sparkle:version>
+            <sparkle:shortVersionString>3.7.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12</sparkle:minimumSystemVersion>
+            <sparkle:tags>
+                 <sparkle:criticalUpdate/>
+            </sparkle:tags>
+            <enclosure url="https://github.com/HearthSim/HSTracker-Releases/releases/download/3.7.7/HSTracker.app.zip" length="71857744" type="application/octet-stream" sparkle:edSignature="KPleYSlZIUJkpHptSjizGeeqYVt1NPu7f8BFCrYVNGLU02AWUVcp4lRQsOLo3RWM4e2XfxwZt75aYTm69voBCQ==" sparkle:dsaSignature="MCwCFAYf3SpohqYVtZEIWdGcBerelI/nAhQkW8dNsEt6BjQF1umZijTBZZml6A=="/>
+        </item><item>
             <title>3.7.6</title>
             <pubDate>Mon, 30 Nov 2026 22:08:17 -0500</pubDate><description>&lt;h2&gt;Battlegrounds&lt;/h2&gt;
 &lt;ul&gt;
@@ -81,7 +99,7 @@
             <enclosure url="https://github.com/HearthSim/HSTracker-Releases/releases/download/3.7.4/HSTracker.app.zip" length="70067491" type="application/octet-stream" sparkle:edSignature="F7QXkbgpld0S7OgjRz2fAjs0pqdUQx+WzMX3nRgqMGhh9OCnejI6tGvoItFPLw6JXlkFhZruNfNPqy0Ja0HEDg==" sparkle:dsaSignature="MC0CFEey763vKfK0llg8k3zKxrW2Co6WAhUAiR7bgQpU5KX52idPtTC0YFHMwuc="/>
         </item><item>
             <title>3.7.3</title>
-            <pubDate>Tue, 03 Nov 2026 19:32:42 -0500</pubDate><description>&lt;p&gt;&lt;strong&gt;Updated for Hearthstone 37.2.0&lt;/strong&gt;&lt;/p&gt;
+            <pubDate>Tue, 03 Nov 2026 19:32:42 -0500</pubDate><description>&lt;p&gt;&lt;strong&gt;Updated for Hearthstone 37.0.2&lt;/strong&gt;&lt;/p&gt;
 &lt;h2&gt;Battlegrounds&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Bob's Buddy now knows which minions have already been reborn.&lt;/li&gt;
