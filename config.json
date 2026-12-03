@@ -50,6 +50,9 @@
 	"velopack": {
 		"rollout": 1.0
 	},
+	"background_mode": {
+		"rollout": 0.0
+	},
 	"battlegrounds_short_names": [
 		{
 			"dbf_id": 81569,
