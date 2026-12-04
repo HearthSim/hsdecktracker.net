@@ -1,5 +1,41 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><item>
+            <title>3.7.8</title>
+            <pubDate>Fri, 04 Dec 2026 14:20:44 -0500</pubDate><description>&lt;h2&gt;Battlegrounds&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Hovering cards that use your last opponent's board, such as Murozond or Cry Foul, now shows that board.&lt;/li&gt;
+&lt;li&gt;Counters can now be moved while the overlay is unlocked during a Battlegrounds match. Their Battlegrounds position is kept apart from the Hearthstone one, and starts where you had already placed them.&lt;/li&gt;
+&lt;li&gt;The last known board now shows Resilient, and the tavern browser can filter by it.&lt;/li&gt;
+&lt;li&gt;The tavern browser now always shows Tavern Tier 7 when Loti, Devilsaur Form is in the pool.&lt;/li&gt;
+&lt;li&gt;Bob's Buddy now shows a message while it is being updated instead of disappearing.&lt;/li&gt;
+&lt;li&gt;Bob's Buddy now handles Pain Promoter, Cunning Chameleon, and Timewarped Graverobber's Fading Reflection better.&lt;/li&gt;
+&lt;li&gt;Fixed the hero power stats being hidden during Sir Finley's hero power choice.&lt;/li&gt;
+&lt;li&gt;Fixed Venomous not showing on minions in the Battlegrounds inspiration panel.&lt;/li&gt;
+&lt;li&gt;Fixed HSTracker freezing when the Timewarp shop opened.&lt;/li&gt;
+&lt;li&gt;Fixed Bob's Buddy ignoring the opponent's secrets.&lt;/li&gt;
+&lt;li&gt;Fixed Bob's Buddy using a wrong Magnetize count.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hearthstone&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Added Related Cards for Anduin's Gift.&lt;/li&gt;
+&lt;li&gt;The mulligan guide pre-lobby panel now loads in Casual.&lt;/li&gt;
+&lt;li&gt;Fixed Related Cards sometimes not showing when hovering cards.&lt;/li&gt;
+&lt;li&gt;Fixed a crash while updating the opponent's Related Cards after a minion died.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;General&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The overlay no longer reacts to hovers or clicks where Hearthstone's own interface, such as the friends list, is drawn over it.&lt;/li&gt;
+&lt;li&gt;Fixed the overlay showing over the edge of the friends list.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <sparkle:version>4063</sparkle:version>
+            <sparkle:shortVersionString>3.7.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12</sparkle:minimumSystemVersion>
+            <sparkle:tags>
+                 <sparkle:criticalUpdate/>
+            </sparkle:tags>
+            <enclosure url="https://github.com/HearthSim/HSTracker-Releases/releases/download/3.7.8/HSTracker.app.zip" length="72023520" type="application/octet-stream" sparkle:edSignature="lyBFevw/cVged1Rc1PiWnbhX11WDgpcc3VKXThnfRWWT4PZou86V+RpNI5kLY3QMn0UGfmlff7SU9+PwDFOFDA==" sparkle:dsaSignature="MCwCFFbogUSPijW4uZS+skRTXLfKbvImAhRfxUBP5HHK4jYo3BxCKYcsU3ETIA=="/>
+        </item><item>
             <title>3.7.7</title>
             <pubDate>Tue, 01 Dec 2026 20:47:53 -0500</pubDate><description>&lt;p&gt;&lt;strong&gt;Updated for Hearthstone 37.2.0&lt;/strong&gt;&lt;/p&gt;
 &lt;h2&gt;Battlegrounds&lt;/h2&gt;
