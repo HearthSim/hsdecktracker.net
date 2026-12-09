@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><item>
+            <title>3.7.9</title>
+            <pubDate>Tue, 08 Dec 2026 21:15:13 -0500</pubDate><description>&lt;h2&gt;Battlegrounds&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The tavern browser can now filter by Mission.&lt;/li&gt;
+&lt;li&gt;Bob's Buddy now handles Patron Gatherer's completed Mission, cards that can't be discarded, and golden Resilient minions in their first combat as golden.&lt;/li&gt;
+&lt;li&gt;Bob's Buddy now knows how many turns are left before a Lockbox in hand opens.&lt;/li&gt;
+&lt;li&gt;Fixed Bob's Buddy resolving hero powers in the wrong order when a hero has two.&lt;/li&gt;
+&lt;li&gt;Fixed Bob's Buddy miscounting Auto Assembler Automatons, and losing them in Duos when your teammate joins combat.&lt;/li&gt;
+&lt;li&gt;Added a Growing Ooze counter.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Arena&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Added Arena Guides to Arenasmith. Hovering a hero shows its Class Guide, and offered legendaries with a Legendary Guide show a guide icon. Zooming a hero or opening a legendary's package shows its guide beside it, and the Guides button opens your class and legendary guides during the draft. They can be turned off in the Arena preferences.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hearthstone&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The deck trackers are now hidden in tutorial matches, and tutorial matches are no longer uploaded to HSReplay.net.&lt;/li&gt;
+&lt;li&gt;Improved performance when the opponent reveals cards that were copied or captured by Photographer Fizzle.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <sparkle:version>4076</sparkle:version>
+            <sparkle:shortVersionString>3.7.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12</sparkle:minimumSystemVersion>
+            <sparkle:tags>
+                 <sparkle:criticalUpdate/>
+            </sparkle:tags>
+            <enclosure url="https://github.com/HearthSim/HSTracker-Releases/releases/download/3.7.9/HSTracker.app.zip" length="72287660" type="application/octet-stream" sparkle:edSignature="nYfTKLSnyP2ck8MSSw4LABRVcrvKjiMaO3LHpAC2t3BmOrAJbuUroZXE7BZCUlCKQehZk9nkuP5PIHRVbAClDA==" sparkle:dsaSignature="MCwCFDrxeXIPXi6HpJv41Dk5FNgiqSrlAhR7wl+VKLhHRCKKjm9Dm5QuLLX6Sw=="/>
+        </item><item>
             <title>3.7.8</title>
             <pubDate>Fri, 04 Dec 2026 14:20:44 -0500</pubDate><description>&lt;h2&gt;Battlegrounds&lt;/h2&gt;
 &lt;ul&gt;
