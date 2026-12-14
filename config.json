@@ -27,7 +27,7 @@
 	},
 	"sales": {
 		"battlegrounds": {
-			"enabled": true,
+			"enabled": false,
 			"id": 7,
 			"discount": 16
 		},
