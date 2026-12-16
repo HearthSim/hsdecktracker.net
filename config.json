@@ -3,12 +3,6 @@
 		"id": 27,
 		"items": []
 	},
-	"collection_banner": {
-		"visible": true,
-		"removable_pre_sync": false,
-		"removable_post_sync": false,
-		"removal_id": 1
-	},
 	"bobs_buddy": {
 		"disabled": false,
 		"min_required_version": "1.62.0",
