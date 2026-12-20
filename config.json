@@ -45,7 +45,7 @@
 		"rollout": 1.0
 	},
 	"background_mode": {
-		"rollout": 0.3
+		"rollout": 0.5
 	},
 	"battlegrounds_short_names": [
 		{
