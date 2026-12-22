@@ -1,5 +1,65 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><item>
+            <title>3.7.11</title>
+            <pubDate>Tue, 22 Dec 2026 18:49:35 -0500</pubDate><description>&lt;h2&gt;Battlegrounds&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The Visual Patch Notes button now only appears when there are patch notes, and is marked NEW for a new patch.&lt;/li&gt;
+&lt;li&gt;The first Visual Patch Notes you see are no longer marked NEW.&lt;/li&gt;
+&lt;li&gt;Leaderboard ratings in the session recap now appear all at once, after names and ratings have loaded.&lt;/li&gt;
+&lt;li&gt;Reduced the rendering cost of the session recap's leaderboard ratings, which could lower Hearthstone's frame rate.&lt;/li&gt;
+&lt;li&gt;Fixed leaderboard tier and tribe showing the previous game's values while the match loads.&lt;/li&gt;
+&lt;li&gt;The top bar now only fades when hovering the leaderboard.&lt;/li&gt;
+&lt;li&gt;The last opponent's board no longer shows a Deity.&lt;/li&gt;
+&lt;li&gt;Fixed Bob's Buddy miscounting Auto Assembler Automatons when the Auto Assembler becomes golden during combat.&lt;/li&gt;
+&lt;li&gt;Fixed Bob's Buddy treating Timewarped Nightmare's enchantment as Recurring Nightmare's.&lt;/li&gt;
+&lt;li&gt;Fixed Bob's Buddy miscounting Auto Assembler Automatons when a copy of a minion in hand is summoned during combat, or when a minion dies after a deathrattle it triggered while alive.&lt;/li&gt;
+&lt;li&gt;Tavern pool statistics sent to HSReplay.net now include the offered heroes' armor.&lt;/li&gt;
+&lt;li&gt;Fixed the session panel keeping a stale final placement when Hearthstone corrects it after the game ends.&lt;/li&gt;
+&lt;li&gt;The experience counter now also shows in the Battlegrounds lobby.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hearthstone&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Added support for Traditional Duos: overlays describing your board hide while your teammate's game is shown.&lt;/li&gt;
+&lt;li&gt;Added an Irida Sinseeker counter.&lt;/li&gt;
+&lt;li&gt;The G'huun counter now shows the damage amount.&lt;/li&gt;
+&lt;li&gt;Fixed related cards using outdated card pools after the legal cards change.&lt;/li&gt;
+&lt;li&gt;Fixed the secret tracker not ruling out secrets when another secret triggers on an attack.&lt;/li&gt;
+&lt;li&gt;Fixed Dark Gift bonuses sometimes not showing on Discover choices until a card was picked.&lt;/li&gt;
+&lt;li&gt;Fixed spectated games sometimes being recorded under your active deck.&lt;/li&gt;
+&lt;li&gt;Mulligan Guide and Tier 7 trial counts now refresh after logging in to or out of HSReplay.net.&lt;/li&gt;
+&lt;li&gt;Reduced hangs from the board and flavor text overlays redrawing when nothing had changed.&lt;/li&gt;
+&lt;li&gt;Turning the experience counter on or off in the preferences now takes effect immediately.&lt;/li&gt;
+&lt;li&gt;Games now save their start and end time, coin, your class, region, rank and league details, your cards, and the deck version they were played with. Previously the start and end time, coin, class and rank were lost.&lt;/li&gt;
+&lt;li&gt;Games played without a deck selected are now kept, grouped by class, instead of being discarded.&lt;/li&gt;
+&lt;li&gt;The deck editor can save a deck as a new minor or major version, keeping the previous version.&lt;/li&gt;
+&lt;li&gt;The deck editor now warns about the card count, a duplicate deck name or a missing tourist instead of refusing to save, and decks can go past their card limit.&lt;/li&gt;
+&lt;li&gt;Added a &amp;quot;Card limits&amp;quot; checkbox to the deck editor to allow more copies of a card.&lt;/li&gt;
+&lt;li&gt;In the deck editor's search, the arrow keys move through the results and Return adds the selected card; ⌘1–9 add one of the visible cards again.&lt;/li&gt;
+&lt;li&gt;Card search in the deck editor now ignores accents.&lt;/li&gt;
+&lt;li&gt;New statistics window, based on Hearthstone Deck Tracker's. It filters games by deck and version, class, opponent, mode, format, league, time frame, season, region, coin, result and opponent name.&lt;/li&gt;
+&lt;li&gt;The statistics summary shows your highlights and a win/loss grid of each class against each opponent class, or of each version of the selected deck, as records or percentages.&lt;/li&gt;
+&lt;li&gt;The statistics window lists your matches, where you can change a game's result or note, move games to another deck or version, see both players' cards, open the replay on HSReplay.net or delete games.&lt;/li&gt;
+&lt;li&gt;The statistics window adds charts of classes played, opponents, and win rates by class and by coin.&lt;/li&gt;
+&lt;li&gt;Added arena statistics: a summary with per-class results, a list of runs, and charts of wins per run, wins by class and win rate against each class.&lt;/li&gt;
+&lt;li&gt;The deck manager's context menu can now clone a deck or one of its saved versions, edit a deck's notes, tags and URL, open the URL, and move decks between arena and constructed.&lt;/li&gt;
+&lt;li&gt;Several decks can now be selected in the deck manager to archive, tag, move or delete them together.&lt;/li&gt;
+&lt;li&gt;Removed The Climb tab and the old statistics window.&lt;/li&gt;
+&lt;li&gt;The deck manager can search decks by name, filter by several classes at once and by tags (matching any or all of them), and choose whether Wild includes Standard decks.&lt;/li&gt;
+&lt;li&gt;Decks can be sorted by last played, last edited or tag, with favorites (decks tagged &amp;quot;Favorite&amp;quot;) first and grouping by class.&lt;/li&gt;
+&lt;li&gt;Each deck in the deck manager now shows its version, a note marker, when it was last played or edited, its tags, and whether it is archived; the active deck is shown in bold.&lt;/li&gt;
+&lt;li&gt;Double-click a deck in the deck manager to use it.&lt;/li&gt;
+&lt;li&gt;Added a Brawl deck filter: decks with a tag containing &amp;quot;Brawl&amp;quot; are Brawl decks and no longer show under Standard or Wild.&lt;/li&gt;
+&lt;li&gt;The deck manager offers Hearthstone Deck Tracker's three deck layouts (Default, Alternative and Legacy), and can hide the date or the Use button and show the last played or last edited date.&lt;/li&gt;
+&lt;li&gt;Added Version History, Missing Cards and Screenshot to the deck manager's context menu.&lt;/li&gt;
+&lt;li&gt;The deck editor now uses Hearthstone Deck Tracker's layout: card database, deck with mana curve, and filters with the deck name, version choice, Save button and warnings, without a separate save dialog.&lt;/li&gt;
+&lt;li&gt;The deck editor's filters gain a Cost and a Class menu, &amp;quot;Include Wild&amp;quot; and &amp;quot;Search card text&amp;quot;; card text is only searched when that option is on.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <sparkle:version>4127</sparkle:version>
+            <sparkle:shortVersionString>3.7.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/HearthSim/HSTracker-Releases/releases/download/3.7.11/HSTracker.app.zip" length="72828343" type="application/octet-stream" sparkle:edSignature="NVxW+n864LX1l7jb+C87NewOeDHaH4hd3Jhb0KbEX52ajnC3QxGwbv0E0qrwQnG6BQCW97iQDlDY+ApfqKNUCg==" sparkle:dsaSignature="MC0CFFk1EiUvRl6FMay16zMhYD0mRJcWAhUAkPMvkoFOpjQ7NQ+uOFdLzKARhFk="/>
+        </item><item>
             <title>3.7.10</title>
             <pubDate>Thu, 10 Dec 2026 19:47:14 -0500</pubDate><description>&lt;p&gt;&lt;strong&gt;Updated for Hearthstone 37.2.2&lt;/strong&gt;&lt;/p&gt;
 &lt;h2&gt;Battlegrounds&lt;/h2&gt;
